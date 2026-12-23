@@ -1,0 +1,26 @@
+# --- Keys and secrets: never upload these ---
+*.rmzkey
+*.rmzbackup
+*.pem.key
+*.pfx
+*.p12
+client_secret*.json
+*Client ID_secret*
+google_client.txt
+*Pin Recovery*
+*recovery key*
+.env
+
+# --- Built files and downloads ---
+*.zip
+*.7z
+*.rar
+*.iso
+*.log
+*.tmp
+__pycache__/
+*.pyc
+
+# --- Windows clutter ---
+Thumbs.db
+desktop.ini
